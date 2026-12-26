@@ -1,26 +1,12 @@
-# devhire — Job Portal
+# DevHire – Tech Job Portal
 
-## Quick Start
-```
-npm install
-npm run dev
-```
-Open http://localhost:5173
+A responsive job portal for searching and posting tech jobs.
 
-## What's fixed
-- Jobs posted via "Post a Job" instantly appear in Find Jobs listings
-- Sort by Recent, Most Applied, Salary High→Low, Salary Low→High all work
-- All pages share job state via React Context (JobsContext)
-
-## Pages
-- `/`          Home / Landing
-- `/jobs`      Job Listings (search, filter, sort)
-- `/jobs/:id`  Job Detail + Apply
-- `/login`     Login & Register
-- `/post-job`  Post a Job (4-step form)
-
-
-
+## Features
+- Home, Job Listings, Job Detail, Login/Register and Post a Job pages
+- Keyword search, category and remote-only filters
+- Sorting by salary or recency
+- Four-step job posting form with validation
 
 ## Tech Stack
 React, React Router DOM, Context API, Tailwind CSS, Vite
